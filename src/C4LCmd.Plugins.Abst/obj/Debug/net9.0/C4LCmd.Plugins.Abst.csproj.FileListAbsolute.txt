@@ -1,0 +1,11 @@
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\bin\Debug\net9.0\C4LCmd.Plugins.Abst.deps.json
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\bin\Debug\net9.0\C4LCmd.Plugins.Abst.dll
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\bin\Debug\net9.0\C4LCmd.Plugins.Abst.pdb
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\C4LCmd.Plugins.Abst.GeneratedMSBuildEditorConfig.editorconfig
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\C4LCmd.Plugins.Abst.AssemblyInfoInputs.cache
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\C4LCmd.Plugins.Abst.AssemblyInfo.cs
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\C4LCmd.Plugins.Abst.csproj.CoreCompileInputs.cache
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\C4LCmd.Plugins.Abst.dll
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\refint\C4LCmd.Plugins.Abst.dll
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\C4LCmd.Plugins.Abst.pdb
+E:\repos\c4lCmd\src\C4LCmd.Plugins.Abst\obj\Debug\net9.0\ref\C4LCmd.Plugins.Abst.dll

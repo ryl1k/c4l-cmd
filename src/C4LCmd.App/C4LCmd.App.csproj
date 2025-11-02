@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\C4LCmd.Core\C4LCmd.Core.csproj" />
+    <ProjectReference Include="..\C4LCmd.Shell\C4LCmd.Shell.csproj" />
+    <ProjectReference Include="..\C4LCmd.Media\C4LCmd.Media.csproj" />
+    <ProjectReference Include="..\C4LCmd.AI\C4LCmd.AI.csproj" />
+    <ProjectReference Include="..\C4LCmd.Storage\C4LCmd.Storage.csproj" />
+    <ProjectReference Include="..\C4LCmd.Plugins.Abst\C4LCmd.Plugins.Abst.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.135" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+</Project>

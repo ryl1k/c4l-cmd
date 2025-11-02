@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "o5nYekAbs7g=",
+  "success": true,
+  "projectFilePath": "E:\\repos\\c4lCmd\\src\\C4LCmd.Shell\\C4LCmd.Shell.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\brawl\\.nuget\\packages\\microsoft.win32.registry\\5.0.0\\microsoft.win32.registry.5.0.0.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\microsoft.windows.cswin32\\0.3.205\\microsoft.windows.cswin32.0.3.205.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\microsoft.windows.sdk.win32docs\\0.1.42-alpha\\microsoft.windows.sdk.win32docs.0.1.42-alpha.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\microsoft.windows.sdk.win32metadata\\61.0.15-preview\\microsoft.windows.sdk.win32metadata.61.0.15-preview.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\microsoft.windows.wdk.win32metadata\\0.12.8-experimental\\microsoft.windows.wdk.win32metadata.0.12.8-experimental.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\system.security.accesscontrol\\6.0.1\\system.security.accesscontrol.6.0.1.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\vanara.core\\4.2.1\\vanara.core.4.2.1.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\vanara.pinvoke.kernel32\\4.2.1\\vanara.pinvoke.kernel32.4.2.1.nupkg.sha512",
+    "C:\\Users\\brawl\\.nuget\\packages\\vanara.pinvoke.shared\\4.2.1\\vanara.pinvoke.shared.4.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}

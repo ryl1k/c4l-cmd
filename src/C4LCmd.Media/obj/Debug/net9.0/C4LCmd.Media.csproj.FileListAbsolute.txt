@@ -1,0 +1,15 @@
+E:\repos\c4lCmd\src\C4LCmd.Media\bin\Debug\net9.0\C4LCmd.Media.deps.json
+E:\repos\c4lCmd\src\C4LCmd.Media\bin\Debug\net9.0\C4LCmd.Media.dll
+E:\repos\c4lCmd\src\C4LCmd.Media\bin\Debug\net9.0\C4LCmd.Media.pdb
+E:\repos\c4lCmd\src\C4LCmd.Media\bin\Debug\net9.0\C4LCmd.Core.dll
+E:\repos\c4lCmd\src\C4LCmd.Media\bin\Debug\net9.0\C4LCmd.Core.pdb
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.csproj.AssemblyReference.cache
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.GeneratedMSBuildEditorConfig.editorconfig
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.AssemblyInfoInputs.cache
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.AssemblyInfo.cs
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.csproj.CoreCompileInputs.cache
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.M.D6934811.Up2Date
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.dll
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\refint\C4LCmd.Media.dll
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\C4LCmd.Media.pdb
+E:\repos\c4lCmd\src\C4LCmd.Media\obj\Debug\net9.0\ref\C4LCmd.Media.dll

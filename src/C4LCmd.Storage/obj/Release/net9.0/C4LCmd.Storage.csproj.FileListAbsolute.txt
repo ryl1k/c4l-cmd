@@ -1,0 +1,15 @@
+E:\repos\c4lCmd\src\C4LCmd.Storage\bin\Release\net9.0\C4LCmd.Storage.deps.json
+E:\repos\c4lCmd\src\C4LCmd.Storage\bin\Release\net9.0\C4LCmd.Storage.dll
+E:\repos\c4lCmd\src\C4LCmd.Storage\bin\Release\net9.0\C4LCmd.Storage.pdb
+E:\repos\c4lCmd\src\C4LCmd.Storage\bin\Release\net9.0\C4LCmd.Core.dll
+E:\repos\c4lCmd\src\C4LCmd.Storage\bin\Release\net9.0\C4LCmd.Core.pdb
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.csproj.AssemblyReference.cache
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.GeneratedMSBuildEditorConfig.editorconfig
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.AssemblyInfoInputs.cache
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.AssemblyInfo.cs
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.csproj.CoreCompileInputs.cache
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.S.D4BDBC57.Up2Date
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.dll
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\refint\C4LCmd.Storage.dll
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\C4LCmd.Storage.pdb
+E:\repos\c4lCmd\src\C4LCmd.Storage\obj\Release\net9.0\ref\C4LCmd.Storage.dll

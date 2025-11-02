@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "C4LCmd.Media/1.0.0": {
+        "dependencies": {
+          "C4LCmd.Core": "1.0.0"
+        },
+        "runtime": {
+          "C4LCmd.Media.dll": {}
+        }
+      },
+      "C4LCmd.Core/1.0.0": {
+        "runtime": {
+          "C4LCmd.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "C4LCmd.Media/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "C4LCmd.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
